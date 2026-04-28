@@ -64,9 +64,10 @@ const images = [
   },
 ];
 
-import SimpleLightbox from "simplelightbox/dist/simple-lightbox.esm"
 
-import "simplelightbox/dist/simple-lightbox.min.css";
+import SimpleLightbox from 'simplelightbox';
+import 'simplelightbox/dist/simple-lightbox.min.css';
+
 const gallery = document.querySelector('.gallery');
 
 const markup = images.map(image => `
@@ -83,7 +84,7 @@ const markup = images.map(image => `
 
 gallery.innerHTML = markup;
 
-new SimpleLightbox('.gallery-item a', {
+new SimpleLightbox('.gallery a', {
     captionsData: 'alt',
     captionDelay: 250,
 });
