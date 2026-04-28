@@ -1,5 +1,5 @@
 
-const formData = {
+let formData = {
   email: "",
   message: "",
 };
@@ -37,7 +37,7 @@ function onFormSubmit(event) {
 
         console.log(formData);
 
-        localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(storageKey);
 
         formData = {
             email: "",
