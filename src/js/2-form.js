@@ -28,7 +28,7 @@ function onInputChange(event) {
 
 form.addEventListener("submit", onFormSubmit);
 function onFormSubmit(event) {
-  event.preventDefault();
+    event.preventDefault();
 
     if (formData.email.trim() === "" || formData.message.trim() === "") {
         alert("Fill please all fields");
@@ -46,3 +46,4 @@ function onFormSubmit(event) {
 
         form.reset();
     }
+}
